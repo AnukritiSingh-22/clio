@@ -1,0 +1,26 @@
+# Core language & numerics
+numpy
+pandas
+
+# Machine learning utilities
+scikit-learn
+
+# Frontend dashboard
+streamlit
+pandas
+plotly
+
+# Visualization backend (used implicitly by Streamlit)
+altair
+
+# Keyboard & mouse sensing
+pynput
+
+# Camera (webcam)
+opencv-python
+
+# Microphone (audio activity)
+sounddevice
+
+# Audio backend dependency (required by sounddevice)
+scipy
