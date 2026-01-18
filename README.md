@@ -112,14 +112,24 @@ The system is fully inspectable and auditable.
 
 ## Running the System
 
-### Backend: Run a Cognitive Load Session
+## Backend: Run a Cognitive Load Session
 
-    python main.py --duration 600 --interval 20
+```bash
+python main.py --duration 600 --interval 20
+```
+## Optional Flags
 
-#### Optional Flags
---camera     (Enable camera engagement signal (experimental))
---mic        (Enable microphone engagement signal (experimental))
+```bash
+--camera   # Enable camera engagement signal (experimental)
+--mic      # Enable microphone engagement signal (experimental)
+```
+## Example: Backend Session with Optional Signals Enabled
 
-### Frontend: Launch the Dashboard (Read-Only)
+```bash
+python main.py --duration 600 --interval 20 --camera --mic 
+```
+## Frontend: Launch the Dashboard (Read-Only)
 
-streamlit run ui/dashboard/app.py
+```bash
+streamlit run ui/dashboard/app.py   
+```
